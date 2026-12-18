@@ -1,0 +1,19 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Text;
+
+namespace OOP_4
+{
+    public class Driver
+    {
+        private int DriverId { get; set; }
+        private string? FullName{ get; set; }
+        public string? PhoneNumber { get; set; }
+        public Driver(int driverId, string? fullName, string? phoneNumber)
+        {
+            DriverId = driverId;
+            FullName = fullName;
+            PhoneNumber = phoneNumber;
+        }
+    }
+}
